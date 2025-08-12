@@ -1,0 +1,73 @@
+@use 'responsive' as *;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+:root {
+  --font-family: IRANSansX;
+  --container-gutter: 16px;
+  --container-max-xs: 540px;
+  --container-max-sm: 720px;
+  --container-max-md: 960px;
+  --container-max-lg: 1264px;
+  --container-max-xl: 1904px;
+  // -moz-font-feature-settings: 'ss02';
+  // -webkit-font-feature-settings: 'ss02';
+  // font-feature-settings: 'ss02';
+  // --swiper-pagination-color: #f0c300;
+  scroll-behavior: smooth;
+  ::-webkit-scrollbar {
+    width: 7px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #d5a84b;
+    border-radius: 22px;
+  }
+}
+html {
+  user-select: none;
+  overflow-y: auto;
+  overflow-x: hidden;
+  font-size: 100%;
+}
+body {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  font-family: var(--font-family);
+  margin: 0;
+  padding: 0;
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+}
+a {
+  text-decoration: none;
+}
+button {
+  outline: none;
+  border: none;
+  cursor: pointer;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  padding: 0;
+  margin: 0;
+}
+button ol,
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}

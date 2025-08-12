@@ -1,0 +1,90 @@
+.introduce {
+  height: 100vh;
+  background: linear-gradient(to bottom right, #eff6ff, white, #f5f3ff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  .scrollDown {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: bounce 2s infinite;
+    cursor: pointer;
+    .scrollText {
+      font-size: size(18);
+      font-weight: 500;
+      color: #4a5565;
+    }
+    .scrollIcon {
+      line-height: 0;
+      text-align: center;
+    }
+  }
+  .logo {
+    width: 150px;
+    height: 150px;
+    padding: 10px;
+    background-color: #082c3d;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  }
+  .title {
+    font-size: size(50);
+    font-weight: bold;
+  }
+  .subtitle {
+    font-size: size(30);
+    font-weight: 500;
+    color: #155dfc;
+  }
+  .description {
+    font-size: size(20);
+    color: #4a5565;
+  }
+  .actions {
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    > button {
+      height: 60px;
+    }
+    .contactus {
+      width: 143px;
+      color: #364153;
+      border: 1px solid #d1d5dc;
+      border-radius: 10px;
+      margin-left: 19px;
+    }
+    .projects {
+      width: 190px;
+      background-image: linear-gradient(to right, #2563eb, #9333ea);
+      color: #fff;
+      border-radius: 10px;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      transform: scale(1);
+
+      &:hover {
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+        transform: scale(1.05);
+      }
+    }
+  }
+}
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(10px);
+  }
+}

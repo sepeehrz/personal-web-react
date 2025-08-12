@@ -1,0 +1,19 @@
+.aboutMe {
+  background-color: #fbf9fa;
+  padding: 40px 0;
+  .title {
+    font-size: size(48);
+    font-weight: bold;
+    color: #101828;
+    text-align: center;
+  }
+  .content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 60px;
+    > div {
+      flex: 0 0 50%;
+    }
+  }
+}

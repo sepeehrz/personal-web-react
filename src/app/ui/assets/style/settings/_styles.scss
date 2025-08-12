@@ -1,0 +1,32 @@
+.container {
+  width: 100%;
+  padding-left: var(--container-gutter);
+  padding-right: var(--container-gutter);
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (min-width: 0px) {
+  .container {
+    max-width: none;
+  }
+}
+@media (min-width: 600px) {
+  .container {
+    max-width: var(--container-max-xs);
+  }
+}
+@media (min-width: 960px) {
+  .container {
+    max-width: var(--container-max-sm);
+  }
+}
+@media (min-width: 1264px) {
+  .container {
+    max-width: var(--container-max-md);
+  }
+}
+@media (min-width: 1904px) {
+  .container {
+    max-width: var(--container-max-lg);
+  }
+}

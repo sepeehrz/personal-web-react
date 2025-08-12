@@ -1,0 +1,37 @@
+.wrapper {
+  padding-left: 30px;
+  .title {
+    font-size: size(25);
+    font-weight: bold;
+    color: #101828;
+    margin-bottom: 30px;
+  }
+  .skills {
+    margin-bottom: 25px;
+
+    .skillTitle {
+      font-size: size(16);
+      font-weight: bold;
+      color: #000;
+    }
+    .skillItems {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+
+      .skill {
+        padding: 5px 10px;
+        color: #1f2937;
+        border-radius: 10px;
+        background-image: linear-gradient(to right, #dbeafe, #e9d5ff);
+        font-size: size(16);
+        font-weight: 500;
+        border: 1px solid #bfbfbf;
+        transition: all 200ms;
+        &:hover {
+          box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+      }
+    }
+  }
+}
