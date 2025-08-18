@@ -11,4 +11,13 @@
     color: #d1d5dc;
     font-size: size(20);
   }
+  .content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-top: 70px;
+    > div {
+      flex: 0 0 48%;
+    }
+  }
 }
