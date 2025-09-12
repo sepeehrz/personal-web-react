@@ -1,10 +1,11 @@
+import {Element} from 'react-scroll';
 import styles from './index.module.scss';
-import Logo from '@app/ui/assets/images/logo_image.png';
 import Icon from '@app/ui/components/icon';
+import Logo from '@app/ui/assets/images/logo_image.png';
 
 function Introduce() {
   return (
-    <div className={styles.introduce}>
+    <Element name='home' className={styles.introduce}>
       <div className={styles.logo}>
         <img src={Logo} alt='' />
       </div>
@@ -23,7 +24,7 @@ function Introduce() {
           color='#4a5565'
         />
       </div>
-    </div>
+    </Element>
   );
 }
 

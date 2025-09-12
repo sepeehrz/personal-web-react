@@ -21,16 +21,18 @@
     align-items: center;
     direction: rtl;
     li {
-      display: flex;
-      align-items: center;
-      cursor: pointer;
-      padding: 8px 15px;
       border-radius: 8px;
-      color: #111827;
-      font-size: size(14);
-      span {
-        line-height: 0;
-        margin-left: 10px;
+      a {
+        display: flex;
+        align-items: center;
+        padding: 8px 15px;
+        font-size: size(14);
+        color: #111827;
+        cursor: pointer;
+        span {
+          line-height: 0;
+          margin-left: 10px;
+        }
       }
       &:not(:last-child) {
         margin-left: 10px;

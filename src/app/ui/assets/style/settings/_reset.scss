@@ -12,19 +12,6 @@
   --container-max-md: 960px;
   --container-max-lg: 1264px;
   --container-max-xl: 1904px;
-  // -moz-font-feature-settings: 'ss02';
-  // -webkit-font-feature-settings: 'ss02';
-  // font-feature-settings: 'ss02';
-  // --swiper-pagination-color: #f0c300;
-  scroll-behavior: smooth;
-  ::-webkit-scrollbar {
-    width: 7px;
-  }
-
-  ::-webkit-scrollbar-thumb {
-    background: #d5a84b;
-    border-radius: 22px;
-  }
 }
 html {
   user-select: none;

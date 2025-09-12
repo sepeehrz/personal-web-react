@@ -1,11 +1,12 @@
-import styles from './index.module.scss';
 import Box from './box/index';
+import {Element} from 'react-scroll';
+import styles from './index.module.scss';
 import TitleSection from '@app/ui/components/sectionTitle';
 
 function Experience() {
   return (
     <>
-      <div className={styles.experience}>
+      <Element name='experience' className={styles.experience}>
         <div className='container'>
           <TitleSection
             title='Experience'
@@ -18,7 +19,7 @@ function Experience() {
             <Box />
           </div>
         </div>
-      </div>
+      </Element>
     </>
   );
 }

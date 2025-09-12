@@ -1,3 +1,4 @@
+import {Element} from 'react-scroll';
 import FormBox from './formBox/index';
 import styles from './index.module.scss';
 import Information from './information/index';
@@ -6,7 +7,7 @@ import TitleSection from '@app/ui/components/sectionTitle';
 function Contactus() {
   return (
     <>
-      <div className={styles.contactus}>
+      <Element name='contactus' className={styles.contactus}>
         <div className='container'>
           <TitleSection
             title='Contact us'
@@ -19,7 +20,7 @@ function Contactus() {
             <FormBox />
           </div>
         </div>
-      </div>
+      </Element>
     </>
   );
 }

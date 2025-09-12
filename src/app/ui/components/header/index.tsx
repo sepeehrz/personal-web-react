@@ -1,37 +1,25 @@
 import {useEffect, useState} from 'react';
 import styles from './index.module.scss';
 import Icon from '@app/ui/components/icon';
+import {Link} from 'react-scroll';
 
 type IconName = React.ComponentProps<typeof Icon>['icon'];
 
 interface MenuItem {
   title: string;
   icon: IconName;
+  to: string;
 }
 
 function Header() {
   const items: MenuItem[] = [
-    {
-      title: 'خانه',
-      icon: 'house'
-    },
-    {
-      title: 'درباره من',
-      icon: 'user'
-    },
-    {
-      title: 'تجربیات',
-      icon: 'briefcase'
-    },
-    {
-      title: 'پروژه ها',
-      icon: 'code'
-    },
-    {
-      title: 'تماس',
-      icon: 'mail'
-    }
+    {title: 'خانه', icon: 'house', to: 'home'},
+    {title: 'درباره من', icon: 'user', to: 'aboutme'},
+    {title: 'تجربیات', icon: 'briefcase', to: 'experience'},
+    {title: 'پروژه ها', icon: 'code', to: 'projects'},
+    {title: 'تماس', icon: 'mail', to: 'contactus'}
   ];
+
   const [activeIndex, setActiveIndex] = useState(0);
   const [isScrolled, setIsScrolled] = useState<boolean>(false);
 
@@ -41,11 +29,7 @@ function Header() {
 
   useEffect(() => {
     const handleScroll = () => {
-      if (window.scrollY > 40) {
-        setIsScrolled(true);
-      } else {
-        setIsScrolled(false);
-      }
+      setIsScrolled(window.scrollY > 40);
     };
 
     window.addEventListener('scroll', handleScroll);
@@ -53,27 +37,35 @@ function Header() {
   }, []);
 
   return (
-    <>
-      <header className={`${styles.header} ${isScrolled ? styles.sticky : ''}`}>
+    <header className={`${styles.header} ${isScrolled ? styles.sticky : ''}`}>
+      <nav aria-label='Main navigation'>
         <ul className={styles.menu}>
           {items.map((item, index) => (
             <li
-              className={activeIndex === index ? styles.active : ''}
               key={index}
-              onClick={() => setActive(index)}>
-              <span>
-                <Icon
-                  icon={item.icon}
-                  color={activeIndex === index ? '#1d4ed8' : '#111827'}
-                  size={16}
-                />
-              </span>
-              {item.title}
+              className={activeIndex === index ? styles.active : ''}>
+              <Link
+                to={item.to}
+                spy={true}
+                smooth={true}
+                offset={-120}
+                duration={700}
+                isDynamic={true}
+                onClick={() => setActive(index)}>
+                <span>
+                  <Icon
+                    icon={item.icon}
+                    color={activeIndex === index ? '#1d4ed8' : '#111827'}
+                    size={16}
+                  />
+                </span>
+                {item.title}
+              </Link>
             </li>
           ))}
         </ul>
-      </header>
-    </>
+      </nav>
+    </header>
   );
 }
 
