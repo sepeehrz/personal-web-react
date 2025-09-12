@@ -1,5 +1,5 @@
 import styles from './index.module.scss';
-import Icons from '@app/ui/components/icon/icon';
+import Icons from '@app/ui/components/icon';
 import Logo from '@app/ui/assets/images/logo_image.png';
 
 function Footer() {

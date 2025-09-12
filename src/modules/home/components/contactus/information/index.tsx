@@ -1,8 +1,16 @@
-import Icons from '@app/ui/components/icon/icon';
+import Icons from '@app/ui/components/icon';
 import styles from './index.module.scss';
 
+type IconName = React.ComponentProps<typeof Icons>['icon'];
+interface MenuItem {
+  icon: IconName;
+  title: string;
+  contact: string;
+  backgroundColor: string;
+}
+
 function Information() {
-  const information = [
+  const information: MenuItem[] = [
     {
       icon: 'mail',
       title: 'email',
@@ -43,7 +51,6 @@ function Information() {
             </div>
           </div>
         ))}
-        <div className={styles.socialTitle}>شبکه‌های اجتماعی</div>
       </div>
     </>
   );

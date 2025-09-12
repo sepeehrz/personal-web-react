@@ -1,9 +1,11 @@
 import styles from './index.module.scss';
-import Icon from '@app/ui/components/icon/icon';
+import Icon from '@app/ui/components/icon';
+
 function IntroduceText() {
   const icons = [{}, {}, {}, {}];
   return (
     <div className={styles.IntroduceText}>
+      <div className={styles.title}>skills</div>
       <div className={styles.text}>
         I have been working professionally in the programming field for almost
         5+ years. I have experience in implementing, developing and maintaining

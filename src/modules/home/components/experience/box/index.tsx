@@ -1,5 +1,5 @@
 import styles from './index.module.scss';
-import Icon from '@app/ui/components/icon/icon';
+import Icon from '@app/ui/components/icon';
 
 function ExperienceBox() {
   return (
